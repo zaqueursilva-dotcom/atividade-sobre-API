@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: rgb(99, 102, 100)
+    ;
+}
+
+div {
+    background: rgb(255, 255, 255);
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow:0 10px 15px rgb(7, 127, 231);
+
+}
+
+button {
+    padding: 10px;
+    background:rgb(7, 127, 231);
+    color: white;
+    border: none;
+}
